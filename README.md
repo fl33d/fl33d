@@ -1,7 +1,7 @@
 <h2 align="center">hamood</h2>
 <p align="center">14 · student developer building and deploying apps for fun (for now)</p>
 
-i'm hoping to get into full-stack development, systems and devops. mostly learning by building things and figuring stuff out as i go.
+i'm hoping to get into full-stack development, systems and devops. mostly learning by building and figuring things out somehow.
 
 **personal projects:** [fleed.app](https://fleed.app)
 
