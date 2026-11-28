@@ -23,4 +23,4 @@ react · tailwind css · cloudflare · docker · git · linux
 
 ---
 
-still learning, still building.
+just learning and building until i can actually scale.
