@@ -12,50 +12,42 @@ i build projects to learn how software works, from the interface to the infrastr
 ### core skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,python,react,tailwind,vite,cloudflare,docker,git,linux&theme=dark" alt="TypeScript, JavaScript, HTML, CSS, Python, React, Tailwind CSS, Vite, Cloudflare, Docker, Git and Linux" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,python,react,tailwind,vite,cloudflare,docker,git,linux&theme=dark" alt="typescript, javascript, html, css, python, react, tailwind css, vite, cloudflare, docker, git and linux" />
 </p>
 
-- **languages**: TypeScript • JavaScript • HTML • CSS • Python (learning)
-- **frontend**: React • Tailwind CSS • Vite
-- **backend & infrastructure**: Cloudflare Workers • Cloudflare D1 • Docker
-- **tools & systems**: Git • GitHub • Linux
+- **languages**: typescript • javascript • html • css • python (learning)
+- **frontend**: react • tailwind css • vite
+- **backend & infrastructure**: cloudflare workers • cloudflare d1 • docker
+- **tools & systems**: git • github • linux
 
 ---
 
 ### featured projects
 
-#### [Fleedfolio](https://github.com/fl33d/Fleedfolio)
-**Portfolio Builder** — *In development*
+#### [fleedfolio](https://github.com/fl33d/Fleedfolio)
+**portfolio builder** — *in development*
 
-A portfolio builder for creating and publishing personal websites.
-- React and TypeScript
-- Cloudflare-powered publishing and infrastructure
-- Focused on flexible layouts and a simple editing experience
-
-<br>
-
-#### [Studeed](https://github.com/fl33d/studeed)
-**GCSE Learning Platform** — *In development*
-
-An adaptive learning platform for GCSE students.
-- Personalised practice and progress tracking
-- Flashcards and revision tools
-- Built around learning at your own pace
+a portfolio builder for creating and publishing personal websites.
+- react and typescript
+- cloudflare-powered publishing and infrastructure
+- focused on flexible layouts and a simple editing experience
 
 <br>
 
-#### FleedAI
-**Private AI Platform** — *In development*
+#### [studeed](https://github.com/fl33d/studeed)
+**gcse learning platform** — *in development*
 
-A platform for working with multiple AI models through one interface.
-- Exploring provider routing and model selection
-- Local-first and privacy-focused development
-- Planned deployment at [ai.fleed.online](https://ai.fleed.online)
+an adaptive learning platform for gcse students.
+- personalised practice and progress tracking
+- flashcards and revision tools
+- built around learning at your own pace
 
----
+<br>
 
-### activity
+#### fleedai
+**private ai platform** — *in development*
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fl33d&theme=dark&hide_border=true" alt="GitHub streak" height="150" />
-</p>
+a platform for working with multiple ai models through one interface.
+- exploring provider routing and model selection
+- local-first and privacy-focused development
+- planned deployment at [ai.fleed.online](https://ai.fleed.online)
