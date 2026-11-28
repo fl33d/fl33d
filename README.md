@@ -17,7 +17,7 @@ react · tailwind css · cloudflare · docker · git · linux
 
 ### projects
 
-- **[fleedfolio](https://github.com/fl33d/Fleedfolio)** — a portfolio builder i'm developing
+- **[fleedfolio](https://github.com/fl33d/fleedfolio)** — a portfolio builder i'm developing
 - **[fleedai](https://github.com/fl33d/fleedai)** — a local-first ai platform i'm experimenting with
 - **[studeed](https://github.com/fl33d/studeed)** — a learning platform i'm building
 
