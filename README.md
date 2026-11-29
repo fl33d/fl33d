@@ -1,9 +1,10 @@
 <h2 align="center">hamood</h2>
-<p align="center">14 · student developer building and deploying apps for fun (for now)</p>
+<p align="center">developer · building software and independent projects</p>
 
-i'm hoping to get into full-stack development, systems and devops. mostly learning by building and figuring things out somehow.
+i'm interested in full-stack development, systems and devops. i learn by building things end to end, understanding how they work, and improving them through real projects.
 
-**personal projects:** [fleed.app](https://fleed.app)
+**portfolio:** [hamood.uk](https://hamood.uk)  
+**projects:** [fleed.app](https://fleed.app)
 
 ---
 
@@ -17,10 +18,10 @@ react · tailwind css · cloudflare · docker · git · linux
 
 ### projects
 
-- **[fleedfolio](https://github.com/fl33d/fleedfolio)** — a portfolio builder i'm developing
-- **[fleedai](https://github.com/fl33d/fleedai)** — a local-first ai platform i'm experimenting with
-- **[studeed](https://github.com/fl33d/studeed)** — a learning platform i'm building
+- **[fleedfolio](https://github.com/fl33d/fleedfolio)** — a guest-first portfolio and CV builder
+- **[fleedai](https://github.com/fl33d/fleedai)** — a private, local-first multi-model AI workbench
+- **[studeed](https://github.com/fl33d/studeed)** — a browser-based learning workspace
 
 ---
 
-just learning and building until i can actually scale.
+most of what i make starts as something i want to understand better. i'm building a foundation across frontend, backend, cloud and systems by shipping projects and learning from the work.
