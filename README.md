@@ -25,3 +25,4 @@ react · tailwind css · cloudflare · docker · git · linux
 ---
 
 most of what i make starts as something i want to understand better. i'm building a foundation across frontend, backend, cloud and systems by shipping projects and learning from the work.
+startup companies hit me up i'm free for anything!
