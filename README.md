@@ -1,7 +1,7 @@
 <h2 align="center">hamood</h2>
-<p align="center">developer · building software and independent projects</p>
+<p align="center">developer · building web apps and independent projects</p>
 
-i'm interested in full-stack development, systems and devops. i learn by building things end to end, understanding how they work, and improving them through real projects.
+i'm interested in full-stack development, systems and devops. i learn by building things end to end, understanding how they work, and improving my skills through real projects.
 
 **portfolio:** [hamood.uk](https://hamood.uk)  
 **projects:** [fleed.app](https://fleed.app)
