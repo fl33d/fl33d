@@ -1,3 +1,5 @@
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=fl33d)
+
 <h2 align="center">hamood</h2>
 <p align="center">developer · building web apps and independent projects</p>
 
