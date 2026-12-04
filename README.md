@@ -1,5 +1,3 @@
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=fl33d)
-
 <h2 align="center">hamood</h2>
 <p align="center">developer · building web apps and independent projects</p>
 
@@ -26,5 +24,8 @@ react · tailwind css · cloudflare · docker · git · linux
 
 ---
 
-most of what i make starts as something i want to understand better. i'm building a foundation across frontend, backend, cloud and systems by shipping projects and learning from the work.
-startup companies hit me up i'm free for anything!
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=fl33d)
+
+
+most of what i make for now is things i can progressively learn from and i'm building a foundation across frontend, backend and cloud in order to move into something bigger.
+startup companies hit me up i'm free for anything! (is a year of claude max pushing it too far?)
