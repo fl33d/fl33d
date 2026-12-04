@@ -28,4 +28,4 @@ react · tailwind css · cloudflare · docker · git · linux
 
 
 most of what i make for now is things i can progressively learn from and i'm building a foundation across frontend, backend and cloud in order to move into something bigger.
-startup companies hit me up i'm free for anything! (is a year of claude max pushing it too far?)
+startup companies hit me up i'm free for anything! (is a year of claude max pushing it too far?) :)
