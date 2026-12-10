@@ -19,7 +19,7 @@ react · tailwind css · cloudflare · docker · git · linux
 ### projects
 
 - **[fleedfolio](https://github.com/fl33d/fleedfolio)** — a guest-first portfolio and CV builder
-- **[fleedai](https://github.com/fl33d/fleedai)** — a private, local-first multi-model AI workbench
+- **[fleedai](https://github.com/fl33d/fleedai)** — a private, local-ish-first multi-model AI workbench that's far from being done (considering renaming it pergus for some lore
 - **[studeed](https://github.com/fl33d/studeed)** — a browser-based learning workspace
 
 ---
