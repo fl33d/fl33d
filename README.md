@@ -1,14 +1,14 @@
 <h2 align="center">hamood</h2>
-<p align="center">developer · building web apps and independent projects</p>
+<p align="center">developer · building web apps and software projects</p>
 
-i'm interested in full-stack development, systems and devops. i learn by building things end to end, understanding how they work, and improving my skills through real projects.
+i build projects to learn how their parts fit together, from the interface to the backend and deployment.
 
 **portfolio:** [hamood.uk](https://hamood.uk)  
 **projects:** [fleed.app](https://fleed.app)
 
 ---
 
-### what i'm working with
+### tools
 
 typescript · javascript · html · css · python
 
@@ -18,14 +18,10 @@ react · tailwind css · cloudflare · docker · git · linux
 
 ### projects
 
-- **[fleedfolio](https://github.com/fl33d/fleedfolio)** — a guest-first portfolio and CV builder
-- **[fleedai](https://github.com/fl33d/fleedai)** — a private, local-ish-first multi-model AI workbench that's far from being done (considering renaming it to pergus)
-- **[studeed](https://github.com/fl33d/studeed)** — a browser-based learning workspace
+- **[fleedfolio](https://github.com/fl33d/fleedfolio)** — a portfolio editor and CV builder
+- **[pergus](https://github.com/fl33d/pergus)** — a private coding workspace for coordinating models and agents
+- **[studeed](https://github.com/fl33d/studeed)** — a browser-based GCSE study app
 
 ---
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=fl33d)
-
-
-most of what i make for now is things i can progressively learn from and i'm building a foundation across frontend, backend and cloud in order to move into something bigger.
-startup companies hit me up i'm free for anything! (or for a sponsorship) :)
+most of these projects are works in progress. i focus on building, testing and improving them as i learn.
